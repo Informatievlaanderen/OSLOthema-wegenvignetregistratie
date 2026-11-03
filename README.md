@@ -1,10 +1,10 @@
-# OSLO Wegenvignetregistratie
-
-<!--TODO: pas de titel aan van de README naar de naam van het traject zoals bijvoorbeeld 'Energiehuis'-->
+# Wegenvignetregistratie
 
 ## Inleiding
 
-<!--TODO: inleidende beschrijving van het traject-->
+Het traject Wegenvignetregistratie streeft naar het uitwisselen van wegenvignetregistraties via een REST API op het MAGDA platform.
+Een wegenvignetregistratie is de inschrijving van een voertuig voor een wegenvignet, dat het recht geeft om gedurende een bepaalde periode gebruik te maken van het wegennet.
+Het Implementatiemodel MAGDA-Wegenvignetregistratie is gebaseerd op het Implementatiemodel MAGDA-Voertuigregistratie en herbruikt verschillende elementen van Schema.org voor de gegevens over het voertuig.
 
 ## Verslagen en presentaties
 
@@ -12,21 +12,15 @@ De verslagen en presentaties van dit traject kan je terugvinden op het [Standaar
 
 ## In deze repository
 
-<!--TODO: voeg de bestanden toe die hier gelinkt worden en vul de changelog aan -->
-
-EAP-files met de UML-diagrammen.\
-Configuratie en bestanden voor het publiceren van de specs in de folders config, site-skeleton en templates.\
-Een [changelog](./CHANGELOG) met wijzigingen tov vorige versies.\
+Het EAP-bestand [OSLO-wegenvignetregistratie-IM.eap](./OSLO-wegenvignetregistratie-IM.eap) met de UML-diagrammen.\
+Configuratie en bestanden voor het publiceren van de specs in de folders [config](./config), [site-skeleton](./site-skeleton) en [templates](./templates).\
+Een [changelog](./resources/CHANGELOG) met wijzigingen tov vorige versies.\
 Diverse resources:
 
-<!-- - Een overzicht van de [use cases](./usecases.md)
-- Een overzicht van gebruikte [bronnen](./bronnen.md) (standaarden, implementaties, regelgeving).
-- Het [modelleringsrapport](./resources/Modelleerrapport.pdf).
-- Een map met [datavoorbeelden](./datavoorbeelden). -->
+- De [codelijsten](./resources/OSLO-wegenvignetregistratie-IM/artefacts/codelijsten) Brandstoftype, Euronorm en Motortype.
+- De [Swagger OpenAPI-beschrijving](./resources/OSLO-wegenvignetregistratie-IM/artefacts/swagger/MAGDA-REST-wegenvignetregistraties-Swagger.yaml) van de MAGDA REST-dienst wegenvignetregistraties, met de herbruikbare [componenten](./resources/OSLO-wegenvignetregistratie-IM/artefacts/swagger/components.yaml).
 
 ## Issues
-
-<!--TODO: pas de link aan naar het juiste repository -->
 
 Via de tab [issues](https://github.com/Informatievlaanderen/OSLOthema-wegenvignetregistratie/issues) kan je opmerkingen en feedback over het model geven.
 
@@ -35,11 +29,9 @@ Via de tab [issues](https://github.com/Informatievlaanderen/OSLOthema-wegenvigne
 <!--TODO: pas de DATUM aan als de standaard voorgelegd is op de WG en toon deze lijn pas als dat gebeurd is -->
 <!--Volgende specificaties worden met de volgende status voorgelegd op WG datastandaarden van `DATUM`.-->
 
-<!--TODO: Pas de tabel aan met de standaarden die uit dit traject voortvloeien met hun status, uitgiftedatum en de nodige links naar het AP, VOC, of IMP. Indien enkel AP of VOC, laat andere links weg-->
-
-<!-- | Naam | Status | Uitgiftedatum | AP       | VOC      | IMP      |
-| ---- | ------ | ------------- | -------- | -------- | -------- |
-|      |        |               | [Link]() | [Link]() | [Link]() | -->
+| Naam                   | Status        | Uitgiftedatum | VOC                                                                          | IMP                                                                                           |
+| ---------------------- | ------------- | ------------- | ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| Wegenvignetregistratie | Zonder status | 2026-10-09    | [Link](https://implementatie.data.vlaanderen.be/ns/magda/wegenvignetregistratie) | [Link](https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/wegenvignetregistratie) |
 
 <!-- ## Codelijsten
 
