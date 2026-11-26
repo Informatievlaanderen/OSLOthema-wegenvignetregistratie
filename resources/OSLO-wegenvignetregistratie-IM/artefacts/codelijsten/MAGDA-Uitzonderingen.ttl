@@ -1,0 +1,79 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst MAGDA Uitzonderingen"@nl;
+    skos:definition "Codelijst van alle uitzonderingen van de MAGDA diensten."@nl;
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA>;
+    skos:notation "Uitzonderingen".
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA> a skos:ConceptScheme;
+    skos:prefLabel "MAGDA codelijsten"@nl;
+    skos:definition "Alle codelijsten die specifiek zijn voor de MAGDA diensten."@nl;
+    skos:notation "MAGDA".
+<https://data.vlaanderen.be/id/concept/MAGDA/Mobiliteit/Uitzondering/16010> a skos:Concept;
+    skos:prefLabel "Verkeerd formaat"@nl;
+    skos:definition "Mismatch tussen verwacht formaat en gekregen formaat van het antwoord vanuit de bron."@nl;
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:notation "16010".
+<https://data.vlaanderen.be/id/concept/MAGDA/Mobiliteit/Uitzondering/30001> a skos:Concept;
+    skos:prefLabel "Geen gegevens"@nl;
+    skos:definition "Geen gegevens gevonden voor de vraag."@nl;
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:notation "30001".
+<https://data.vlaanderen.be/id/concept/MAGDA/Mobiliteit/Uitzondering/40001> a skos:Concept;
+    skos:prefLabel "Geen geldige wettelijke context"@nl;
+    skos:definition "Er werd geen geldige wettelijke context opgegeven."@nl;
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:notation "40001".
+<https://data.vlaanderen.be/id/concept/MAGDA/Mobiliteit/Uitzondering/50000> a skos:Concept;
+    skos:prefLabel "Ongeldige parameters"@nl;
+    skos:definition "Ongeldige gegevens in de vraag."@nl;
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:notation "50000".
+<https://data.vlaanderen.be/id/concept/MAGDA/Mobiliteit/Uitzondering/60006> a skos:Concept;
+    skos:prefLabel "Geen bronantwoord"@nl;
+    skos:definition "Geen antwoord van bron ontvangen."@nl;
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:notation "60006".
+<https://data.vlaanderen.be/id/concept/MAGDA/Mobiliteit/Uitzondering/60007> a skos:Concept;
+    skos:prefLabel "Bronantwoord niet interpreteerbaar"@nl;
+    skos:definition "Kan antwoord bron niet interpreteren."@nl;
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:notation "60007".
+<https://data.vlaanderen.be/id/concept/MAGDA/Mobiliteit/Uitzondering/60009> a skos:Concept;
+    skos:prefLabel "Technisch probleem"@nl;
+    skos:definition "Er heeft zich een technisch probleem voorgedaan."@nl;
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:notation "60009".
+<https://data.vlaanderen.be/id/concept/MAGDA/Mobiliteit/Uitzondering/60013> a skos:Concept;
+    skos:prefLabel "Fout in brontoegang"@nl;
+    skos:definition "Fout in toegang naar de bron."@nl;
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:notation "60013".
+<https://data.vlaanderen.be/id/concept/MAGDA/Mobiliteit/Uitzondering/99983> a skos:Concept;
+    skos:prefLabel "Onbekende broncode"@nl;
+    skos:definition "MAGDA code niet aanwezig voor terug gekomen broncode, contacteer MAGDA helpdesk."@nl;
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:notation "99983".
+<https://data.vlaanderen.be/id/concept/MAGDA/Mobiliteit/Uitzondering/99994> a skos:Concept;
+    skos:prefLabel "Onbekende bronfout"@nl;
+    skos:definition "Onverwachte fout bij de bron."@nl;
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:notation "99994".
+<https://data.vlaanderen.be/id/concept/MAGDA/Mobiliteit/Uitzondering/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'MAGDA Uitzonderingen'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering>;
+    skos:notation "UITZONDERING".
