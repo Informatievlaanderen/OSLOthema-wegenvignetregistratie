@@ -14,7 +14,7 @@ De verslagen en presentaties van dit traject kan je terugvinden op het [Standaar
 
 Het EAP-bestand [OSLO-wegenvignetregistratie-IM.eap](./OSLO-wegenvignetregistratie-IM.eap) met de UML-diagrammen.\
 Configuratie en bestanden voor het publiceren van de specs in de folders [config](./config), [site-skeleton](./site-skeleton) en [templates](./templates).\
-Een [changelog](./resources/CHANGELOG) met wijzigingen tov vorige versies.\
+Een [changelog](./resources/OSLO-wegenvignetregistratie-IM/artefacts/CHANGELOG.md) met wijzigingen tov vorige versies.\
 Diverse resources:
 
 - De [codelijsten](./resources/OSLO-wegenvignetregistratie-IM/artefacts/codelijsten) Brandstoftype, Euronorm, Motortype en MAGDA-Uitzonderingen.

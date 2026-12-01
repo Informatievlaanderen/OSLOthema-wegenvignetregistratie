@@ -19,6 +19,7 @@ en dit project volgt [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - In de OpenAPI-specificatie is voorkeursnaam (Concept, Euronorm, Brandstoftype, Motortype) een object met `@value` en `@language` (`nl`), en Identificator.identificator een object met `@value` en optioneel `@type`. Voorheen waren beide een string.
 - Problemdetail.status heeft type `integer` in plaats van `number`.
 - `MAGDA-REST-wegenvignetregistraties-Swagger.yaml` bijgewerkt naar versie 0.2.0.
+- Deze changelog is verplaatst naar `artefacts/CHANGELOG.md`, zodat hij mee gepubliceerd wordt en de link op de specificatiepagina werkt.
 - `servers.url` verwijst naar de productieomgeving (https://implementatie.data.vlaanderen.be) in plaats van de testomgeving.
 - Het patroon voor `@context` in WegenvignetRegistratieEnvelope is niet langer vast ingesteld op de testomgeving, maar verwijst naar de context van de omgeving waarin de specificatie gepubliceerd wordt.
 
