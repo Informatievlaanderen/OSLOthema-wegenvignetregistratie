@@ -17,8 +17,8 @@ Configuratie en bestanden voor het publiceren van de specs in de folders [config
 Een [changelog](./resources/CHANGELOG) met wijzigingen tov vorige versies.\
 Diverse resources:
 
-- De [codelijsten](./resources/OSLO-wegenvignetregistratie-IM/artefacts/codelijsten) Brandstoftype, Euronorm en Motortype.
-- De [Swagger OpenAPI-beschrijving](./resources/OSLO-wegenvignetregistratie-IM/artefacts/swagger/MAGDA-REST-wegenvignetregistraties-Swagger.yaml) van de MAGDA REST-dienst wegenvignetregistraties, met de herbruikbare [componenten](./resources/OSLO-wegenvignetregistratie-IM/artefacts/swagger/components.yaml).
+- De [codelijsten](./resources/OSLO-wegenvignetregistratie-IM/artefacts/codelijsten) Brandstoftype, Euronorm, Motortype en MAGDA-Uitzonderingen.
+- De [Swagger OpenAPI-beschrijving](./resources/OSLO-wegenvignetregistratie-IM/artefacts/swagger/MAGDA-REST-wegenvignetregistraties-Swagger.yaml) van de MAGDA REST-dienst wegenvignetregistraties. Deze verwijst naar de herbruikbare componenten (`components.yaml`), die bij publicatie door de OSLO-toolchain gegenereerd en ernaast gepubliceerd worden.
 
 ## Issues
 
