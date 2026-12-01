@@ -1,0 +1,59 @@
+{
+  "@context": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/wegenvignetregistratie/v0.2.0/context/wegenvignetregistratie.jsonld",
+  "@type": "WegenvignetRegistratieEnvelope",
+  "data": [
+    {
+      "@type": "Wegenvignetregistratie",
+      "registratieDatum": "2026-11-03",
+      "heeftVoertuigregistratie": {
+        "@type": "Registratie",
+        "nummerplaat": {
+          "@type": "Nummerplaat",
+          "registratienummer": {
+            "@type": "Identificator",
+            "identificator": {
+              "@value": "1ABC123"
+            }
+          }
+        },
+        "voertuig": {
+          "@type": "Voertuig",
+          "vin": {
+            "@type": "Identificator",
+            "identificator": {
+              "@value": "WVWZZZAUZLP551560"
+            }
+          },
+          "eersteRegistratieDatum": "2026-11-19",
+          "voertuigMotor": [
+            {
+              "@type": "MotorSpecificatie",
+              "motorType": [
+                {
+                  "@type": "Motortype",
+                  "@id": "https://data.vlaanderen.be/id/concept/Motortype/verbrandingsmotor",
+                  "code": "verbrandingsmotor",
+                  "voorkeursnaam": {
+                    "@value": "Verbrandingsmotor",
+                    "@language": "nl"
+                  }
+                }
+              ],
+              "brandstofType": [
+                {
+                  "@type": "Brandstoftype",
+                  "@id": "https://data.vlaanderen.be/id/concept/Brandstoftype/10",
+                  "code": "10",
+                  "voorkeursnaam": {
+                    "@value": "Benzine",
+                    "@language": "nl"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

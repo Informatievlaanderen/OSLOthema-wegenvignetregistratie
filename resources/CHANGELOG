@@ -9,6 +9,7 @@ en dit project volgt [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 - Codelijst MAGDA-Uitzonderingen (`codelijsten/MAGDA-Uitzonderingen.csv` en `.ttl`), conceptschema https://data.vlaanderen.be/id/conceptscheme/MAGDA/Mobiliteit/Uitzondering, met 13 uitzonderingscodes.
+- Datavoorbeeld `datavoorbeelden/wegenvignetregistratie_envelope_1.jsonld`: een antwoord (WegenvignetRegistratieEnvelope) van de MAGDA REST-dienst dat geldig is volgens de OpenAPI-specificatie van versie 0.2.0.
 - Elke enumeratie (Euronorm, Brandstoftype, Motortype) heeft nu ook in de JSON-LD-context en de SHACL de eigenschappen code (skos:notation) en voorkeursnaam (skos:prefLabel), waarmee een waarde uit een codelijst doorgegeven wordt. Voorheen stonden die alleen in de OpenAPI-specificatie, waardoor ze bij JSON-LD-verwerking verloren gingen.
 
 ### Changed

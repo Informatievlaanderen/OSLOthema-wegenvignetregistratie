@@ -19,6 +19,7 @@ Diverse resources:
 
 - De [codelijsten](./resources/OSLO-wegenvignetregistratie-IM/artefacts/codelijsten) Brandstoftype, Euronorm, Motortype en MAGDA-Uitzonderingen.
 - De [Swagger OpenAPI-beschrijving](./resources/OSLO-wegenvignetregistratie-IM/artefacts/swagger/MAGDA-REST-wegenvignetregistraties-Swagger.yaml) van de MAGDA REST-dienst wegenvignetregistraties. Deze verwijst naar de herbruikbare componenten (`components.yaml`), die bij publicatie door de OSLO-toolchain gegenereerd en ernaast gepubliceerd worden.
+- Een map met [datavoorbeelden](./resources/OSLO-wegenvignetregistratie-IM/artefacts/datavoorbeelden), met een voorbeeldantwoord van de MAGDA REST-dienst.
 
 ## Issues
 
