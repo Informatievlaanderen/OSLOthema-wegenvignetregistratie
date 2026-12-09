@@ -32,13 +32,14 @@
 
 {% block summary %}
 <p>
-Het MAGDA-wegenvignetregistraties Implementatiemodel is gebasseerd op het <a href="" target="_blank">MAGDA-voertuigregistratie Implementatiemodel</a> dat
-zich op haar beurt baseert op <a href="https://www.eucaris.net/" target="_blank">Eucaris</a>,
-de Europese standaard om voertuigregistraties uit te wisselen tussen lidstaten.
+Het implementatiemodel MAGDA-voertuigkenmerken beschrijft de gegevens die de MAGDA REST-dienst voertuigkenmerken teruggeeft:
+de registratie van een voertuig in het nationale register, met de nummerplaat, de kenmerken van het voertuig en de motor,
+zoals ze gelden op het opgevraagde tijdstip.
 </p>
 <p>
-Het implementatiemodel herbruikt verschillende elementen van <a href="https://schema.org/Vehicle" target="_blank">Schema.org</a>
-waar alle relevante attributen over voertuigen zijn opgenomen die ook bij een registratie van een voertuig van toepassing zijn.
+Het model is gebaseerd op het <a href="https://data.vlaanderen.be/ns/voertuigregistratie" target="_blank">vocabularium OSLO Voertuigregistratie</a>
+en herbruikt verschillende elementen van <a href="https://schema.org/Vehicle" target="_blank">Schema.org</a>
+voor de kenmerken van het voertuig. Het volgt het implementatiemodel MAGDA-wegenvignetregistratie op.
 </p>
 {% endblock %}
 
@@ -48,7 +49,7 @@ Een set van herbruikbare Swagger OpenAPI componenten voor dit implementatiemodel
 <a href="{{ data.metadata.documentroot }}/resources/swagger/components.yaml" target="_blank">{{ data.metadata.documentroot }}/resources/swagger/components.yaml</a>
 </p>
 <p>
-Deze componenten zijn gebruikt in de MAGDA OpenAPI beschrijving van de wegenvignetregistraties REST dienst, die hier terug te vinden is:
-<a href="{{ data.metadata.documentroot }}/resources/swagger/MAGDA-REST-wegenvignetregistraties-Swagger.yaml" target="_blank">{{ data.metadata.documentroot }}/resources/swagger/MAGDA-REST-wegenvignetregistraties-Swagger.yaml</a>
+Deze componenten zijn gebruikt in de MAGDA OpenAPI beschrijving van de voertuigkenmerken REST dienst, die hier terug te vinden is:
+<a href="{{ data.metadata.documentroot }}/resources/swagger/MAGDA-REST-voertuigkenmerken-Swagger.yaml" target="_blank">{{ data.metadata.documentroot }}/resources/swagger/MAGDA-REST-voertuigkenmerken-Swagger.yaml</a>
 </p>
 {% endblock %}

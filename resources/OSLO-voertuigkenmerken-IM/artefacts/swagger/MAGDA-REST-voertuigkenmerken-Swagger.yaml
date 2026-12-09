@@ -1,0 +1,178 @@
+openapi: 3.1.0
+info:
+  title: MAGDA VoertuigKenmerken REST
+  description: OSLO-conforme REST API voor het opvragen van de kenmerken van een geregistreerd voertuig.
+  version: 0.2.0
+servers:
+  - url: /v1/mobiliteit
+    description: Basis URL. Via Apigee https://iv.api.vlaanderen.be/api/v1/mobiliteit (TNI https://iv.api.tni-vlaanderen.be/api/v1/mobiliteit, TST https://iv.api.test-vlaanderen.be/api/v1/mobiliteit).
+paths:
+  /voertuigkenmerken:
+    get:
+      summary: Enveloppe om voertuigkenmerken en bijhorende validatiewaarschuwingen uit te wisselen.
+      description: Volg de REST richtlijnen van Digitaal Vlaanderen bij het gebruik van deze klasse binnen VDIP.
+      operationId: VoertuigKenmerkenGET
+      security:
+        - OAuth2:
+            - dv_magda_mobiliteit_voertuigkenmerken_v1_G
+      parameters:
+        - $ref: '#/components/parameters/XCorrelationId'
+        - name: nummerplaat
+          required: true
+          in: query
+          description: Nummerplaat van het voertuig waarvan men de kenmerken wenst op te vragen, zonder edit-tekens.
+          schema:
+            type: string
+        - name: registratiedatum
+          required: true
+          in: query
+          description: Tijdstip (RFC 3339, met tijdzone) waarop de toestand van de voertuigregistratie wordt opgevraagd.
+          schema:
+            type: string
+            format: date-time
+      responses:
+        '200':
+          description: VoertuigKenmerkenEnvelope met de gevonden registraties. Als geen registraties gevonden zijn, ontbreekt het data-veld en legt een Uitzondering in de warning-array uit wat niet gevonden werd (30001). Ook niet-blokkerende uitzonderingen (bv. 99983, 30042) staan in de warning-array.
+          headers:
+            X-Correlation-Id:
+              $ref: '#/components/headers/XCorrelationId'
+          content:
+            application/ld+json:
+              schema:
+                $ref: 'components.yaml#/components/schemas/VoertuigKenmerkenEnvelope'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '412':
+          $ref: '#/components/responses/PreconditionFailed'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+        '502':
+          $ref: '#/components/responses/BadGateway'
+        '503':
+          $ref: '#/components/responses/ServiceUnavailable'
+        '504':
+          $ref: '#/components/responses/GatewayTimeout'
+components:
+  securitySchemes:
+    OAuth2:
+      type: oauth2
+      description: OAuth 2.0 via ACM, client credentials. Enkel ACM OAuth tokens worden aanvaard, als Bearer token in de Authorization header. Apigee controleert token en scope.
+      flows:
+        clientCredentials:
+          tokenUrl: https://authenticatie.vlaanderen.be/op/v1/token
+          scopes:
+            dv_magda_mobiliteit_voertuigkenmerken_v1_G: Leestoegang tot mobiliteit.voertuigkenmerken v1 (GET).
+  parameters:
+    XCorrelationId:
+      name: X-Correlation-Id
+      required: true
+      in: header
+      description: Correlatie ID van het request, door de afnemer gezet en ongewijzigd doorgegeven. De response bevat dezelfde waarde in de X-Correlation-Id header.
+      schema:
+        type: string
+        minLength: 10
+        maxLength: 36
+  headers:
+    XCorrelationId:
+      description: Correlatie ID van het request. Gelijk aan de waarde van de X-Correlation-Id header in het request.
+      schema:
+        type: string
+        minLength: 10
+        maxLength: 36
+    RetryAfter:
+      description: Aantal seconden dat de afnemer moet wachten voor een nieuwe poging.
+      schema:
+        type: integer
+        minimum: 0
+  responses:
+    BadRequest:
+      description: Bad Request. De vraag bevat ongeldige of ontbrekende gegevens (nummerplaat, registratiedatum of X-Correlation-Id). Type op het hoogste niveau is de generieke validatiefout; de MAGDA-codes (50000) staan in errors.
+      headers:
+        X-Correlation-Id:
+          $ref: '#/components/headers/XCorrelationId'
+      content:
+        application/problem+json:
+          schema:
+            $ref: 'components.yaml#/components/schemas/Problemdetail'
+    Unauthorized:
+      description: Unauthorized. Token ontbreekt, is ongeldig of vervallen (40006).
+      headers:
+        X-Correlation-Id:
+          $ref: '#/components/headers/XCorrelationId'
+      content:
+        application/problem+json:
+          schema:
+            $ref: 'components.yaml#/components/schemas/Problemdetail'
+    Forbidden:
+      description: Forbidden. Geldig token zonder vereiste scope of machtiging (40001).
+      headers:
+        X-Correlation-Id:
+          $ref: '#/components/headers/XCorrelationId'
+      content:
+        application/problem+json:
+          schema:
+            $ref: 'components.yaml#/components/schemas/Problemdetail'
+    PreconditionFailed:
+      description: Pre-condition failed. Situatie en MAGDA-code nog te bepalen (zie Uitzonderingen).
+      headers:
+        X-Correlation-Id:
+          $ref: '#/components/headers/XCorrelationId'
+      content:
+        application/problem+json:
+          schema:
+            $ref: 'components.yaml#/components/schemas/Problemdetail'
+    TooManyRequests:
+      description: Too Many Requests. Rate limit van Apigee overschreden; wacht de tijd in Retry-After af.
+      headers:
+        X-Correlation-Id:
+          $ref: '#/components/headers/XCorrelationId'
+        Retry-After:
+          $ref: '#/components/headers/RetryAfter'
+      content:
+        application/problem+json:
+          schema:
+            $ref: 'components.yaml#/components/schemas/Problemdetail'
+    InternalServerError:
+      description: Internal Server Error. Technisch probleem binnen MAGDA (60009).
+      headers:
+        X-Correlation-Id:
+          $ref: '#/components/headers/XCorrelationId'
+      content:
+        application/problem+json:
+          schema:
+            $ref: 'components.yaml#/components/schemas/Problemdetail'
+    BadGateway:
+      description: Bad Gateway. Gegevens in mob2e niet interpreteerbaar (60007 of 16010) of fout bij de databankvraag (99994).
+      headers:
+        X-Correlation-Id:
+          $ref: '#/components/headers/XCorrelationId'
+      content:
+        application/problem+json:
+          schema:
+            $ref: 'components.yaml#/components/schemas/Problemdetail'
+    ServiceUnavailable:
+      description: Service Unavailable. mob2e niet bereikbaar of time-out (60006), geen toegang tot mob2e (60013) of dienst gepauzeerd (60019); probeer opnieuw na Retry-After.
+      headers:
+        X-Correlation-Id:
+          $ref: '#/components/headers/XCorrelationId'
+        Retry-After:
+          $ref: '#/components/headers/RetryAfter'
+      content:
+        application/problem+json:
+          schema:
+            $ref: 'components.yaml#/components/schemas/Problemdetail'
+    GatewayTimeout:
+      description: Gateway Timeout. De gateway kreeg geen antwoord van de business dienst binnen de time-out.
+      headers:
+        X-Correlation-Id:
+          $ref: '#/components/headers/XCorrelationId'
+      content:
+        application/problem+json:
+          schema:
+            $ref: 'components.yaml#/components/schemas/Problemdetail'
