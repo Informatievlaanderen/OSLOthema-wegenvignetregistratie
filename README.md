@@ -32,5 +32,5 @@ Via de tab [issues](https://github.com/Informatievlaanderen/OSLOthema-wegenvigne
 
 | Naam                   | Versie | Status        | Uitgiftedatum | VOC                                                                              | IMP                                                                                               |
 | ---------------------- | ------ | ------------- | ------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Voertuigkenmerken      | 0.2.0  | Zonder status | 2026-12-09    | [Link](https://implementatie.data.vlaanderen.be/ns/magda/voertuigkenmerken)      | [Link](https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/voertuigkenmerken)      |
+| Voertuigkenmerken      | 0.2.0  | Zonder status | 2026-12-10    | [Link](https://implementatie.data.vlaanderen.be/ns/magda/voertuigkenmerken)      | [Link](https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/voertuigkenmerken)      |
 | Wegenvignetregistratie | 0.2.0  | Zonder status | 2026-12-01    | [Link](https://implementatie.data.vlaanderen.be/ns/magda/wegenvignetregistratie) | [Link](https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/wegenvignetregistratie) |

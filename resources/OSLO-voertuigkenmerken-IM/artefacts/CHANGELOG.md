@@ -5,7 +5,7 @@ Alle noemenswaardige wijzigingen aan dit implementatiemodel worden in dit bestan
 Het formaat is gebaseerd op [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 en dit project volgt [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.2.0] - 2026-12-09
+## [0.2.0] - 2026-12-10
 
 Eerste publicatie van het implementatiemodel voertuigkenmerken. Het volgt het [implementatiemodel wegenvignetregistratie](https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/wegenvignetregistratie/v0.2.0) v0.2.0 op: de MAGDA REST-dienst geeft generiek de kenmerken van een geregistreerd voertuig terug, niet langer een wegenvignetregistratie.
 
